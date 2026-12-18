@@ -3,6 +3,7 @@
 [![CI](https://github.com/shifulegend/nomadtty/actions/workflows/ci.yml/badge.svg)](https://github.com/shifulegend/nomadtty/actions/workflows/ci.yml)
 [![License: PolyForm Shield 1.0.0](https://img.shields.io/badge/License-PolyForm_Shield_1.0.0-blue.svg)](https://polyformproject.org/licenses/shield/1.0.0)
 [![Publish](https://github.com/shifulegend/nomadtty/actions/workflows/publish.yml/badge.svg)](https://github.com/shifulegend/nomadtty/actions/workflows/publish.yml)
+[![Sponsor](https://img.shields.io/github/sponsors/shifulegend?label=Sponsor&logo=github&color=ea4aaa)](https://github.com/sponsors/shifulegend)
 
 **A mobile-friendly, agent-friendly web terminal you can access from anywhere.**
 
@@ -68,12 +69,6 @@ Captured over 5G. Sensitive fields (server IP, session ID, URL, branch name) are
   `sub_filter`
 
 ---
-
-
-
-> If you like my work or if it helped you, buy me a coffee or A100😉
-
-[![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-red)](https://github.com/sponsors/shifulegend)
 
 ## Quick Install (Debian / Ubuntu) — one command
 
@@ -1014,6 +1009,13 @@ not public issues.
 
 For help, see [SUPPORT.md](SUPPORT.md). See [CHANGELOG.md](CHANGELOG.md) for notable
 changes between releases.
+
+## Support NomadTTY
+
+Sponsorships fund testing on real phones and tablets, work on the Session Manager and MCP server, and security fixes.
+
+- **Individuals:** [Sponsor on GitHub](https://github.com/sponsors/shifulegend) (monthly or one-time)
+- **Teams & Companies:** Logo placement and maintenance sponsorship tiers are available on [GitHub Sponsors](https://github.com/sponsors/shifulegend).
 
 ---
 
